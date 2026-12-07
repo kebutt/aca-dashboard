@@ -8,7 +8,7 @@ Interactive accommodation-centre assessment dashboard for Búzi and Nhamatanda, 
 - The programme reports 80 assessed centres. This snapshot is not a verified complete 80-centre registry.
 - The website is read-only and has no live Kobo connection. Republishing a build does not make the historical data current.
 - Appropriateness, readiness, capacity and evidence coverage use the existing draft ACA calculation rules. Methodology status and evidence gaps remain visible.
-- The supplied example profile, PDF and photograph are reference material; they are not evidence of automatic attachment synchronisation.
+- Individual centre profiles are generated from the 45 published historical assessment records.
 
 Maps, filters, profiles, CSV/GeoJSON export, printing and local calculation scenarios run in the browser. Basemap tiles require internet access. Shared reviews, saved methodology changes, account administration and credential entry belong to the protected operational application and are not available here.
 
@@ -52,4 +52,4 @@ Automatic Kobo collection is a separate implementation step. See [Kobo infrastru
 
 ## Attribution
 
-OpenStreetMap attribution remains on the basemap. The included reference material retains its source attribution. Publishing this edition does not assign a new licence to assessment data or third-party reference material.
+OpenStreetMap attribution remains on the basemap. Publishing this edition does not assign a new licence to assessment data.
